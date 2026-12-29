@@ -1,5 +1,7 @@
 # RSS Reader
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A terminal-based RSS reader with TUI interface, built in Rust.
 
 ## Features
@@ -94,4 +96,4 @@ url = "/github/trending/daily"
 
 ## License
 
-Apache License 2.0. See `LICENSE`.
+MITNC-1.0 (`LICENSE`).
